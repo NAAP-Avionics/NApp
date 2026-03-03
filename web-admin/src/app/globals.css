@@ -1,0 +1,24 @@
+:root {
+  --bg: #f3f8fc;
+  --card: #ffffff;
+  --primary: #0b4f8a;
+  --text: #243447;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 10px 24px rgba(12, 45, 88, 0.08);
+}
+.nav { display: flex; gap: 1rem; padding: 1rem; background: #fff; border-bottom: 1px solid #e2ebf5; }
+.container { padding: 1rem 1.5rem 2rem; }
